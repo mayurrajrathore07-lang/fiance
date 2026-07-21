@@ -1,0 +1,203 @@
+.manage-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f5f7;
+    padding: 40px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+
+.manage-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    max-width: 1200px;
+    width: 100%;
+}
+
+
+.manage-card {
+    width: 100%;
+    max-width: 440px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+    padding: 0;
+
+    overflow: hidden;
+}
+
+.edit-btn {
+    background-color: transparent;
+    border: none;
+    color: #635bff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(3, 13, 38, 0.15);
+}
+
+
+.try-btn:hover {
+    background-color: #1a243d;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 15px -3px rgba(3, 13, 38, 0.15);
+}
+
+.card-top-bar {
+    background-color: #635bff;
+
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.dot.red {
+    background-color: #ff5f56;
+}
+
+.dot.yellow {
+    background-color: #ffbd2e;
+}
+
+.dot.green {
+    background-color: #27c93f;
+}
+
+
+.card-body {
+    padding: 24px 28px;
+    background-color: #ffffff;
+}
+
+.team-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.team-header h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #000000;
+}
+
+.edit-btn {
+    background: transparent;
+    border: none;
+    color: #000000;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+
+.team-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.team-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.team-row:last-child {
+    border-bottom: none;
+}
+
+.member-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.member-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111827;
+
+}
+
+.member-role {
+    font-size: 0.78rem;
+    color: #9ca3af;
+
+}
+
+.more-options {
+    color: #d1d5db;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+
+.manage-content {
+    max-width: 520px;
+}
+
+.manage-content h1 {
+    font-size: 3.4rem;
+    font-weight: 700;
+    line-height: 1.08;
+    color: #000000;
+    margin: 0 0 20px 0;
+    letter-spacing: -0.02em;
+}
+
+.manage-content p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #1f2937;
+    margin: 0 0 28px 0;
+}
+
+.try-btn {
+    background-color: #635bff;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.try-btn:hover {
+    background-color: #524ae3;
+}
+
+@media (max-width: 900px) {
+    .manage-container {
+        flex-direction: column-reverse;
+        gap: 40px;
+    }
+}

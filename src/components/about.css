@@ -1,0 +1,128 @@
+#about.section-placeholder {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    gap: 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #111111;
+}
+
+
+.freq {
+    flex: 1;
+    max-width: 450px;
+    padding-top: 30px;
+}
+
+.freq h2 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    text-transform: capitalize;
+    letter-spacing: -0.02em;
+}
+
+.freq p {
+    font-size: 1.1rem;
+    color: #4a4a4a;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+.try-btn {
+    background-color: #635BFF;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    text-transform: capitalize;
+}
+
+.try-btn:hover {
+    background-color: #4b43e0;
+}
+
+
+.question {
+    flex: 1.2;
+}
+
+.faq-item {
+    border-top: 1px solid #e5e5e5;
+    padding: 24px 0;
+    transition: all 0.2s ease;
+}
+
+.faq-item:last-child {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.6rem;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+
+}
+
+
+.faq-question::-webkit-details-marker {
+    display: none;
+}
+
+.faq-question::after {
+    content: '+';
+    font-size: 2rem;
+    font-weight: 300;
+    color: #111111;
+    transition: transform 0.2s ease;
+    margin-right: 100px;
+}
+
+
+details[open] .faq-question::after {
+    content: '−';
+}
+
+.faq-answer {
+    padding-top: 16px;
+    color: #555555;
+    font-size: 2.05rem;
+    line-height: 1.6;
+}
+
+
+@media (max-width: 850px) {
+    #about.section-placeholder {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .freq {
+        max-width: 100%;
+    }
+
+    .question {
+        width: 100%;
+    }
+
+    .freq h2 {
+        font-size: 2.2rem;
+    }
+
+    .faq-question {
+        font-size: 1.25rem;
+    }
+}
