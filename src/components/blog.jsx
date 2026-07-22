@@ -21,7 +21,7 @@ function Blog() {
               <h4>Anton de Swardt</h4>
               <div className="card-stars">⭐⭐⭐⭐⭐</div>
             </div>
-            <button className="next-btn">→</button>
+            <button className="next-btn">👉</button>
           </div>
 
           <div className="testimonial-card">
@@ -43,7 +43,7 @@ function Blog() {
               <h4>Anton de Swardt</h4>
               <div className="card-stars">⭐⭐⭐⭐⭐</div>
             </div>
-            <button className="next-btn">→</button>
+            <button className="next-btn">👉</button>
           </div>
 
 

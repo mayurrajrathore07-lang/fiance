@@ -43,9 +43,10 @@
     gap: 24px;
     overflow-x: auto;
     overflow-y: hidden;
-    width: calc(100% - 350px);
+    width: 600px;
     padding-bottom: 10px;
     cursor: grab;
+    padding-top: 20px;
 }
 
 .slider-track:active {
@@ -53,11 +54,11 @@
 }
 
 .slider-track::-webkit-scrollbar {
-    height: 8px;
+    height: 12px;
 }
 
 .slider-track::-webkit-scrollbar-thumb {
-    background: #999;
+    background: #0a0a0a;
     border-radius: 10px;
 }
 
@@ -72,8 +73,8 @@
 }
 
 .heroimg {
-    width: 400px;
-    height: 200px;
+    width: 450px;
+    height: 250px;
     object-fit: cover;
     border-radius: 10px;
     background-color: black;
@@ -105,8 +106,9 @@
     border: none;
     background: black;
     color: white;
-    width: 45px;
-    height: 45px;
-    border-radius: 50%;
-    cursor: pointer;
+    width: 80px;
+    height: 25px;
+    border-radius: 30%;
+    align-items: center;
+
 }
