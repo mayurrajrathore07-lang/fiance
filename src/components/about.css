@@ -53,6 +53,9 @@
 
 .question {
     flex: 1.2;
+    font-family: sans-serif;
+    font-weight: bold;
+
 }
 
 .faq-item {

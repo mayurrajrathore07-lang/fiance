@@ -74,29 +74,6 @@ const companies = [
   }
 ];
 
-const tasks = [
-  {
-    id: 1,
-    name: "Finance reporting",
-    percentage: 86
-  },
-  {
-    id: 2,
-    name: "Update leadership",
-    percentage: 100
-  },
-  {
-    id: 3,
-    name: "Business proposal",
-    percentage: 42
-  },
-  {
-    id: 4,
-    name: "Onboarding plan",
-    percentage: 10
-  }
-];
-
 function Pricing() {
   return (
     <section id="pricing" className="pricing-section">
@@ -142,50 +119,6 @@ function Pricing() {
             <button className="admin-btn">
               Try for free
             </button>
-          </div>
-
-          <div className="tasks-window">
-            
-            <div className="window-header">
-              <div className="window-dots">
-                <span className="dot dot-red"></span>
-                <span className="dot dot-yellow"></span>
-                <span className="dot dot-green"></span>
-              </div>
-            </div>
-
-            <div className="window-body">
-              <div className="tasks-header">
-                <span className="tasks-title">Tasks</span>
-                <a href="#view-all" className="tasks-view-all">View all</a>
-              </div>
-
-              <ul className="task-list">
-                {tasks.map((task) => (
-                  <li key={task.id} className="task-row">
-                    <div className="task-icon-container">
-                      <svg className="task-icon" viewBox="0 0 24 24" fill="currentColor">
-                        <rect x="5" y="5" width="5" height="5" rx="1" />
-                        <rect x="14" y="5" width="5" height="5" rx="1" />
-                        <rect x="5" y="14" width="5" height="5" rx="1" />
-                        <rect x="14" y="14" width="5" height="5" rx="1" />
-                      </svg>
-                    </div>
-                    
-                    <div className="task-details">
-                      <div className="task-info">
-                        <span className="task-name">{task.name}</span>
-                        <span className="task-percentage">{task.percentage}%</span>
-                      </div>
-                      <div className="progress-container">
-                        <div className={`progress-bar ${task.percentage === 100 ? 'pb-green' : 'pb-purple'}`} style={{ width: `${task.percentage}%` }}></div>
-                      </div>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            
           </div>
           
         </div>
