@@ -162,11 +162,15 @@
 }
 
 .admin-container {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4.5rem;
     align-items: center;
     width: 100%;
 }
+
+
+
 
 .admin-content {
     display: flex;
@@ -229,4 +233,3 @@
         font-size: 2.75rem;
     }
 }
-
