@@ -3,7 +3,7 @@ import heroImg from "../assets/hero.jpg";
 
 function Blog() {
   return (
-    <section className="testimonial-section">
+    <section id="blog" className="testimonial-section">
       <div className="says">
         <div className="header-box">
           <h2>What others are saying about Us</h2>

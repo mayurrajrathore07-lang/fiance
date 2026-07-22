@@ -14,7 +14,7 @@ function Footer() {
           <div className="footer-column">
             <h4 className="footer-heading">Company</h4>
             <ul className="footer-list">
-              <li><a href="#hero" className="footer-link">Home</a></li>
+              <li><a href="#home" className="footer-link">Home</a></li>
               <li><a href="#pricing" className="footer-link">Pricing</a></li>
               <li><a href="#about" className="footer-link">About</a></li>
               <li><a href="#blog" className="footer-link">Blog</a></li>

@@ -11,7 +11,7 @@ const teamMembers = [
 
 function Manage() {
     return (
-        <section className="manage-section">
+        <section id="manage" className="manage-section">
             <div className="manage-container">
 
 
