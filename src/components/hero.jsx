@@ -23,7 +23,9 @@ function Hero() {
           </h1>
 
           <p className="hero-subtitle">
-            "Our finance department has experienced significant growth through strategic planning and responsible management. Resulting in increased revenue, profitability, and financial stability. We're committed to continued growth and success."
+            "Our finance department has experienced significant growth through strategic
+            planning and responsible management. Resulting in increased revenue, profitability,
+            and financial stability. We're committed to continued growth and success."
           </p>
 
           <form onSubmit={handleSubmit} className="hero-form">
