@@ -20,6 +20,7 @@ function App() {
         <Blog />
         <About />
         <Contact />
+        <Try />
       </main>
 
       <Footer />
