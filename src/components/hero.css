@@ -243,3 +243,68 @@
         font-size: 14px;
     }
 }
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2.35rem;
+    }
+
+    .hero-input-container {
+        flex-direction: column;
+        border-radius: 20px;
+        padding: 12px;
+        background-color: #f8fafc;
+        gap: 12px;
+        align-items: stretch;
+    }
+
+    .hero-input {
+        padding: 8px 12px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .btn-primary {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .card-rewards {
+        padding: 14px;
+        border-radius: 16px;
+    }
+
+    .rewards-icon-wrapper {
+        width: 32px;
+        height: 32px;
+    }
+
+    .rewards-icon {
+        width: 16px;
+        height: 16px;
+    }
+
+    .rewards-title {
+        font-size: 0.85rem;
+    }
+
+    .card-revenue {
+        padding: 14px;
+        border-radius: 16px;
+    }
+
+    .revenue-value {
+        font-size: 1.35rem;
+        margin-top: 4px;
+    }
+
+    .revenue-label {
+        font-size: 11px;
+    }
+
+    .revenue-change {
+        font-size: 9px;
+        padding: 1px 6px;
+    }
+}

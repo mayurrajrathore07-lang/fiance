@@ -1,10 +1,9 @@
 .testimonial-section {
     display: flex;
     align-items: center;
-    gap: 100px;
     width: 100%;
     background-color: #f4f5f7;
-    padding: 40px 30px;
+    padding: 60px 0;
     box-sizing: border-box;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
@@ -12,30 +11,40 @@
 .says {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 60px 2rem 80px;
+    padding: 0 2rem;
     display: flex;
     align-items: center;
+    width: 100%;
+    gap: 40px;
 }
 
 .header-box {
-    flex: 0 0 350px;
-    margin-right: 100px;
+    flex: 0 0 320px;
 }
 
 .header-box h2 {
-    font-size: 3.5rem;
+    font-size: 3rem;
     font-weight: bold;
-    min-width: 300px;
+    line-height: 1.15;
+    margin-bottom: 16px;
 }
 
 .header-box p {
     font-size: 1rem;
     color: #666;
+    margin-bottom: 16px;
+    line-height: 1.5;
 }
 
 .header-box .stars {
     font-size: 1.2rem;
     color: gold;
+    margin-bottom: 6px;
+}
+
+.header-box .subtext {
+    font-size: 0.85rem;
+    color: #888;
 }
 
 .slider-track {
@@ -43,10 +52,11 @@
     gap: 24px;
     overflow-x: auto;
     overflow-y: hidden;
-    width: 600px;
-    padding-bottom: 10px;
+    flex: 1;
+    padding: 20px 5px 20px 5px;
     cursor: grab;
-    padding-top: 20px;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
 }
 
 .slider-track:active {
@@ -54,61 +64,120 @@
 }
 
 .slider-track::-webkit-scrollbar {
-    height: 12px;
+    height: 8px;
+}
+
+.slider-track::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
 }
 
 .slider-track::-webkit-scrollbar-thumb {
-    background: #0a0a0a;
+    background: #cccccc;
     border-radius: 10px;
+}
+
+.slider-track::-webkit-scrollbar-thumb:hover {
+    background: #999999;
 }
 
 .testimonial-card {
     flex: 0 0 auto;
-    width: 500px;
+    width: 520px;
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 24px;
     background: #fff;
     border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+    border: 1px solid #eaeaea;
 }
 
 .heroimg {
-    width: 450px;
-    height: 250px;
+    width: 200px;
+    height: 160px;
     object-fit: cover;
-    border-radius: 10px;
-    background-color: black;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .card-content h3 {
-    font-size: 1.5rem;
+    font-size: 1.35rem;
     font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.card-content h4 {
-    font-size: 1.2rem;
-    font-weight: bold;
-    margin-bottom: 10px;
+    color: var(--text-main);
+    margin: 0;
 }
 
 .card-content p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.card-content h4 {
     font-size: 1rem;
-    color: #666;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin: 0;
 }
 
 .card-stars {
-    font-size: 1.2rem;
+    font-size: 1rem;
     color: gold;
 }
 
 .next-btn {
-    border: none;
-    background: black;
-    color: white;
-    width: 80px;
-    height: 25px;
-    border-radius: 30%;
-    align-items: center;
+    display: none; /* Hide standard buttons if slider-track uses scrollbar */
+}
 
+@media (max-width: 1024px) {
+    .says {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 40px;
+    }
+
+    .header-box {
+        flex: 1 1 auto;
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .header-box h2 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .says {
+        padding: 0 1rem;
+    }
+
+    .header-box h2 {
+        font-size: 2.15rem;
+    }
+
+    .testimonial-card {
+        width: 290px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .heroimg {
+        width: 100%;
+        height: 180px;
+    }
 }

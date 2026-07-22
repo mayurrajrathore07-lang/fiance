@@ -91,7 +91,7 @@
     font-weight: 300;
     color: #111111;
     transition: transform 0.2s ease;
-    margin-right: 100px;
+    margin-right: 16px;
 }
 
 
@@ -102,7 +102,7 @@ details[open] .faq-question::after {
 .faq-answer {
     padding-top: 16px;
     color: #555555;
-    font-size: 2.05rem;
+    font-size: 1.05rem;
     line-height: 1.6;
 }
 
@@ -111,21 +111,44 @@ details[open] .faq-question::after {
     #about.section-placeholder {
         flex-direction: column;
         gap: 40px;
+        padding: 40px 20px;
     }
 
     .freq {
         max-width: 100%;
+        text-align: center;
+        padding-top: 0;
+    }
+
+    .freq h2 {
+        font-size: 2.5rem;
+    }
+
+    .freq p {
+        margin-bottom: 24px;
+    }
+
+    .freq .try-btn {
+        margin: 0 auto;
+        display: block;
+        width: max-content;
     }
 
     .question {
         width: 100%;
     }
 
+    .faq-question {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
     .freq h2 {
-        font-size: 2.2rem;
+        font-size: 2.15rem;
     }
 
     .faq-question {
-        font-size: 1.25rem;
+        font-size: 1.15rem;
     }
 }
