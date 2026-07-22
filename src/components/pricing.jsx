@@ -1,4 +1,5 @@
 import "./pricing.css";
+import ram from "../assets/ram.png";
 
 const features = [
   {
@@ -78,7 +79,7 @@ function Pricing() {
   return (
     <section id="pricing" className="pricing-section">
       <div className="pricing-container">
-        
+
         <div className="features-bar">
           <div className="features-bar-text">
             Various kinds of feature varience that can help you for financial mangement.
@@ -108,7 +109,7 @@ function Pricing() {
         </div>
 
         <div className="admin-container">
-          
+
           <div className="admin-content">
             <h2 className="admin-title">
               Take the pain out of company admin
@@ -120,7 +121,10 @@ function Pricing() {
               Try for free
             </button>
           </div>
-          
+          <div className="admin-image-container">
+            <img src={ram} className="admin-image" alt="Company" />
+          </div>
+
         </div>
 
       </div>

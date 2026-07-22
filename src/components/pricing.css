@@ -22,6 +22,7 @@
     box-shadow: 0 20px 45px rgba(85, 81, 255, 0.16);
     position: relative;
     overflow: hidden;
+    margin-bottom: 20px;
 }
 
 .features-bar-text {
@@ -105,12 +106,14 @@
 .logos-section {
     text-align: center;
     width: 100%;
+    margin-top: 10px;
+    margin-bottom: 20px;
 }
 
 .logos-title {
-    color: #94a3b8;
-    font-size: 13px;
-    font-weight: 600;
+    color: #777fad;
+    font-size: 18px;
+    font-weight: 900;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     margin-bottom: 2.25rem;
@@ -167,10 +170,29 @@
     gap: 4.5rem;
     align-items: center;
     width: 100%;
+    margin-top: 20px;
 }
 
+.admin-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
 
+.admin-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
+.admin-image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
 
 .admin-content {
     display: flex;
@@ -216,6 +238,11 @@
 }
 
 @media (max-width: 992px) {
+    .admin-container {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
     .admin-content {
         align-items: center;
         text-align: center;
