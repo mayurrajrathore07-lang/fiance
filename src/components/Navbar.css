@@ -1,0 +1,108 @@
+.navbar {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    transition: all 0.3s ease;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.navbar-logo:hover {
+    opacity: 0.9;
+}
+
+.navbar-logo-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.navbar-logo-text {
+    font-family: var(--font-title);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--text-main);
+    letter-spacing: -0.02em;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 2.25rem;
+}
+
+.navbar-link {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-muted);
+    transition: color 0.2s ease;
+}
+
+.navbar-link:hover {
+    color: var(--text-main);
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.btn-signin {
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.btn-signin:hover {
+    color: var(--text-main);
+}
+
+.btn-signup {
+    padding: 10px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    background-color: var(--text-main);
+    border: none;
+    border-radius: 9999px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(3, 13, 38, 0.1);
+    transition: all 0.2s ease;
+}
+
+.btn-signup:hover {
+    background-color: #1a243d;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 15px -3px rgba(3, 13, 38, 0.15);
+}
+
+@media (max-width: 768px) {
+    .navbar-links {
+        display: none;
+    }
+}

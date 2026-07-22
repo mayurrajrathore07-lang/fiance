@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import "./hero.css";
 
 function Hero() {
   const [email, setEmail] = useState('');
