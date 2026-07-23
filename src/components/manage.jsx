@@ -14,7 +14,6 @@ function Manage() {
         <section id="manage" className="manage-section">
             <div className="manage-container">
 
-
                 <SpotlightCard
                     className="manage-card"
                     spotlightColor="rgba(31, 192, 16, 0.15)"
@@ -26,6 +25,7 @@ function Manage() {
                             <span className="dot green"></span>
                         </div>
                     </div>
+
 
 
                     <div className="card-body">
