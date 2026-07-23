@@ -7,6 +7,7 @@ import Blog from './components/blog';
 import About from './components/about';
 import Contact from './components/contact';
 import Footer from './components/footer';
+import Try from './components/try';
 
 function App() {
   return (
@@ -20,10 +21,10 @@ function App() {
         <Blog />
         <About />
         <Contact />
-        <Try />
       </main>
 
       <Footer />
+      <Try />
     </div>
   );
 }
